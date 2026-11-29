@@ -6,7 +6,6 @@ Eestikeelne õpirakendus TLÜ programmeerimise aluste õppimiseks. Ava index.htm
 Lisa index.html ja README.md avalikku GitHubi repositooriumi. Settings → Pages → Deploy from a branch → main → /(root) → Save. Ava Pages seadetes kuvatav avalik aadress ja kontrolli toimimist.
 
 ## Allikad
-- https://www.cs.tlu.ee/~inga/prog_HK/
 - https://progeopik.cs.ut.ee/
 - https://allendowney.github.io/ThinkPython/
 - https://docs.python.org/3/tutorial/
